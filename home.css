@@ -123,7 +123,10 @@ p{max-width:60ch}
 /* Who */
 .who p{font-size:20px;line-height:1.55;color:#dcdad4}
 .who .why{font-size:clamp(22px,2.3vw,28px);line-height:1.38;color:#fff;font-weight:500;text-wrap:pretty}
-.who .why + p{margin-top:24px}
+.who .me{display:flex;gap:26px;align-items:flex-start}
+.who .me img{width:120px;height:120px;border-radius:10px;object-fit:cover;flex:none}
+.who .me + p{margin-top:24px}
+@media (max-width:560px){.who .me{flex-direction:column;gap:18px}.who .me img{width:96px;height:96px}}
 .who .rows{margin-top:28px}
 .who .rows > div:first-child{border-top:1px solid var(--rule)}
 
